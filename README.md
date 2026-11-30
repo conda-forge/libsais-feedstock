@@ -5,7 +5,7 @@ Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/libsais-feedsto
 
 Home: https://github.com/IlyaGrebnov/libsais
 
-Package license: Apache-2.0
+Package license: Apache-2.0 WITH LLVM-exception
 
 Summary: Fast linear-time construction of suffix array, LCP array and Burrows-Wheeler transform
 

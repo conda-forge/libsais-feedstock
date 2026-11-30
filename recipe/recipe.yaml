@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: libsais
-  version: "2.12.2"
+  version: "2.12.3"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/IlyaGrebnov/libsais/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 9a3ab90beb94ef4d9cf633f39f3d45fe355401dcffcda067a4e330895afc20d7
+  sha256: ebb0c2ef810290642fa16dbea1824608cb42b46447bdadb24a6b252ee7153b2a
 
 build:
   number: 0
